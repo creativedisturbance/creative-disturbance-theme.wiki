@@ -1,0 +1,3 @@
+# Welcome to the creative-disturbance-theme wiki!
+
+WordPress provides a multitude of ways to make changes to a site's appearance. Over the years, several different people have contributed to the look and feel of Creative Disturbance. As a result, there are layers of changes stacked on top of each other that can make editing the site a daunting task for new hires. The goal of this wiki is to help clarify how things work, and where you should be looking in order to change certain features on the site. Good luck.
