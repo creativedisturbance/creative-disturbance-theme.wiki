@@ -7,3 +7,5 @@ Creating a new template is fairly simple. Simply create a new php page within th
 ![comment](http://i.imgur.com/CW6MKZi.png)
 
 Your template will then be available to select from the list when creating or editing a page.
+
+![template](http://i.imgur.com/fX7O0at.png)
