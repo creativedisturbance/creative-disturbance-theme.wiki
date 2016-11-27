@@ -3,6 +3,7 @@ WordPress allows for the creation of template pages that will define how differe
 
 # Creating a New Template
 Creating a new template is fairly simple. Simply create a new php page within the `page templates` directory, and be sure to include the name of the template in a comment at the top inside of a php tag.
-`/*
-  * Template Name: Foobar
- */`
+
+![comment](http://imgur.com/CW6MKZi)
+
+Your template will then be available to select from the list when creating or editing a page.
